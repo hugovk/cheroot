@@ -750,6 +750,7 @@ jobs:
         - >-
           3.10
         - 3.9
+        - 3.16
         runner-vm-os:
         - ubuntu-24.04-arm
         - ubuntu-24.04
